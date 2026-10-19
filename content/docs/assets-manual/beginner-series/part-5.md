@@ -14,22 +14,26 @@ weight: 50
 
 ## Editing World Collisions
 
-1. Open the CodeWalker World View, navigate to the right-side panel, and in the top-left go to the 'Selection' tab to change from Entity to Collision.
-2. Find the collisions you want to edit and copy the .ybn filename when selecting the collision.
-3. Go to Tools -> RPF Explorer and export the .ybn as XML.
+1. Open the CodeWalker World View, navigate to the right-side panel, and in the top-left go to the **Selection** tab to change from **Entity** to **Collision**.
+2. Find the collisions you want to edit and copy the `.ybn` filename when selecting the collision.
+3. Go to **Tools -> RPF Explorer**, search for the `.ybn`, right-click it and choose **Export XML**.
 4. Import the XML into Blender.
-5. Make any edits you wish, then export the .ybn file.
-6. If you wish to add new collision objects, position them in **World Coordinates** and create a new collision material for each mesh object.
-7. Set the **Sollumz Type** for the new collision object to "Bound Poly Box" under object properties in the Sollumz tab.
-8. Ensure you parent the new collision object to the correct Bound GeometryBVH that has the proper flags.
-9. Export your .ybn file.
+5. Make any edits you wish, then export the `.ybn` file.
+
+To add new collision objects (optional):
+
+1. Position each new object in **World Coordinates** and create a new collision material for each mesh object.
+2. Set the **Sollumz Type** for the new collision object to **Bound Poly Box** under object properties in the **Sollumz** tab.
+3. Ensure you parent the new collision object to the correct **Bound GeometryBVH** that has the proper flags, and export your `.ybn` file.
 
 ## Embedded Model Collisions
 
-1. Select your drawable object, go to Collisions -> Create Bounds, and click "Create Bound."
-2. Select the created Bound Composite and, in the drop-down, change it from "Bound Composite" to "Bound GeometryBVH," then click Create Bounds.
-3. Select the Bound GeometryBVH, and in the viewport, press V and select "Apply Flag Preset."
-4. Create a collision mesh or basic primitive shapes, then parent them to the BVH object and set the **Sollumz types** using the drop-down menu.
-5. Ensure each collision object has the correct Sollumz type (Bound Poly Mesh for geometry, Bound Poly Box for boxes) and a proper collision material.
+1. Select your Drawable object, go to **Collisions -> Create Bounds**, and click **Create Bound**.
+2. Select the created **Bound Composite**.
+3. From the dropdown, change the selection from **Bound Composite** to **Bound GeometryBVH**.
+4. Click **Create Bounds**.
+5. Select the **Bound GeometryBVH**, and in the viewport, press **V** and select **Apply Flag Preset**.
+6. Create a collision mesh or basic primitive shapes, then parent them to the **BVH** object and set their **Sollumz Type** using the dropdown menu.
+7. Ensure each collision object has the correct Sollumz Type (**Bound Poly Mesh** for geometry, **Bound Poly Box** for boxes) and a proper collision material.
 
 {{% article-nav %}}

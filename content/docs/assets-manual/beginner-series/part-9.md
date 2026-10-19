@@ -20,7 +20,7 @@ weight: 90
 1. Open **Edit -> Preferences -> Add-ons -> Sollumz**.
 2. Navigate to **General**.
 3. Locate the **Game Asset Libraries** section.
-4. Click the **+** button to add a new asset library.
+4. Click **+** to add a new asset library.
 5. Select an **empty directory** where the generated `.blend` files will be stored.
 
 ## Building the Library
@@ -30,7 +30,7 @@ weight: 90
 3. Click **Build Asset Library**.
 4. Select your **GTAV game directory**.
 5. Ensure you **do not have any custom RPFs** anywhere in the game directory, as these will break the extraction process.
-6. *(Optional)* Use the **Regex** filter to limit which assets are extracted.
+6. Optional: Use the **Regex** filter to limit which assets are extracted.
 7. If extracting the entire game directory, expect the process to take **approximately 25 minutes to 1 hour**, depending on your PC.
 
 ## Using the Asset Library

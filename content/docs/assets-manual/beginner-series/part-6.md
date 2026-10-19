@@ -5,7 +5,7 @@ weight: 60
 
 {{% youtube id="dVkvYm4eDeI" %}}
 
-## What We'll Cover At a Glance
+## What We'll Cover in This Part
 
 - Introduction to LODs (Level of Detail)
 - Creating and exporting HD and LOD models in Blender with Sollumz
@@ -13,9 +13,7 @@ weight: 60
 - Linking HD and LOD entities through YMAP hierarchy
 - Generating manifests and validating your setup
 
----
-
-## Setting up LOD Model(s)
+## Setting Up LOD Model(s)
 
 1. Prepare two versions of the same asset:
    - **HD model** (full-detail version)
@@ -41,12 +39,12 @@ weight: 60
    - **LodLevel** = `LODTYPES_DEPTH_LOD`
 7. Save the LOD YMAP.
 
-## Parenting YMAPs:
+## Parenting YMAPs
 
 1. Copy the LOD YMAP filename and set it as the **Parent** for the HD YMAP.
 2. Select the HD entity and, in the **LOD Hierarchy** tab, set **ParentIndex** from `-1` to `0`.
 3. Select the LOD entity and, in the **LOD Hierarchy** tab, set **NumChildren** to `1`.
-4. In the project window, open **Tools > Manifest Generator**, click **Generate**, and save the `_manifest.ymf` file.
+4. In the project window, open **Tools -> Manifest Generator**, click **Generate**, and save the `_manifest.ymf` file.
 
 ## Summary
 

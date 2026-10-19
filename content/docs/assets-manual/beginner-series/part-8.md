@@ -29,18 +29,8 @@ Use the following GTAV model as your template:
 
 ### Steps
 
-1. Select the door mesh and snap the 3D cursor to it:
-
-   ```
-   Mesh -> Snap -> Cursor to Selected
-   ```
-
-2. Switch to Object Mode and set the origin to the 3D cursor:
-
-   ```
-   Object -> Set Origin -> Origin to 3D Cursor
-   ```
-
+1. In **Edit Mode**, select the door mesh and snap the 3D cursor to it with **Mesh -> Snap -> Cursor to Selected**.
+2. Switch to **Object Mode** and set the origin to the 3D cursor with **Object -> Set Origin -> Origin to 3D Cursor**.
 3. Make sure the origin is at the hinge point so the door rotates correctly.
 4. Align your custom door with the vanilla template and apply all transforms.
 5. Convert your custom model into a Drawable.
