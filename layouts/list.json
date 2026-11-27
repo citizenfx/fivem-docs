@@ -3,7 +3,7 @@
 {
     "content": {{.RenderShortcodes | htmlUnescape | jsonify}},
     "params": {{.Params | jsonify }},
-    "searchIndex": {{ $offlineSearchIndexFingerprint.Permalink | jsonify }},
+    "searchIndex": {{ $offlineSearchIndexFingerprint.RelPermalink | jsonify }},
     "pages": [
         {{ template "json-nav-section" (dict "section" .FirstSection)  }}
     ]
