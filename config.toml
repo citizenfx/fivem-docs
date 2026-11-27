@@ -79,3 +79,9 @@ weight = 60
 
 [params.ui]
 sidebar_menu_compact = true
+
+[server]
+  [[server.headers]]
+    for = "/**"
+    [server.headers.values]
+      Access-Control-Allow-Origin = "*"
