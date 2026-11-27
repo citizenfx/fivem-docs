@@ -7,6 +7,6 @@ RedM requires a fully updated installation of Red Dead Redemption 2. If you do n
 
 RedM does not condone the use of pirated software and **will not work** with illegitimate versions of Red Dead Redemption 2.
 
+- [Rockstar Games Store](https://store.rockstargames.com/game/buy-red-dead-redemption-2#compare-editions)
 - [Steam](https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/)
 - [Epic Games Store](https://store.epicgames.com/en-US/p/red-dead-redemption-2)
-- [Rockstar Warehouse](https://store.rockstargames.com/game/buy-red-dead-redemption-2#compare-editions)
