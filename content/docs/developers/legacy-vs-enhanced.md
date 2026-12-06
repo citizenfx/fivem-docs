@@ -114,6 +114,18 @@ Mono was replaced by **.NET**.
 The only requirement for .NET is a .NET 10 SDK and optionally some IDE.
 We will share more information on what this means for developers in the future.
 
+#### Lua 5.5
+
+The Lua scripting runtime on FiveM for GTAV Enhanced is Lua 5.5 instead of Lua 5.4 (since the December 3 patch). FiveM for GTAV Legacy stays on Lua 5.4. Review your scripts for these incompatibilities:
+
+- `global` is now a reserved word, so it can no longer be used as a variable or function name.
+- The control variable of a `for` loop is read only. If your loop changes it, declare a local variable with the same name inside the loop body and change that instead.
+- A chain of `__call` metamethods can have at most 15 objects.
+- When `nil` is used as an error object, it is replaced by a string message.
+- `_VERSION` is `"LuaGLM 5.5"`. Version checks such as `_VERSION:find('5.4')` fail, so a library that refuses to load without Lua 5.4 will not load on Enhanced.
+
+`lua54 'yes'` in the resource manifest is still accepted.
+
 #### Pure Mode
 
 Pure mode is now **always enabled** and can no longer be turned off.

@@ -299,6 +299,8 @@ This setting is deprecated and you do not need to enable it. As of June 2025, Lu
 
 Enables Lua 5.4. You can read more about Lua 5.4 at https://www.lua.org/manual/5.4/manual.html
 
+On FiveM for GTAV Enhanced, the runtime is Lua 5.5 (`_VERSION` is `"LuaGLM 5.5"`). `lua54 'yes'` is still accepted. See [What's Changed in FiveM for GTAV Enhanced](/docs/developers/legacy-vs-enhanced/#lua-55).
+
 ```lua
 lua54 'yes'
 ```
