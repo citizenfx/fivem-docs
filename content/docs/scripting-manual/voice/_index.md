@@ -350,6 +350,14 @@ The following ConVars from the Mumble system are **no longer available** in Five
 
 All new voice natives are **server-side only**, which removes the security issues that came with client-controlled Mumble channels. The server fully owns channel membership, mute, and deaf state.
 
+#### Things to know when migrating
+
+- **Players are not in any channel by default.** With `sv_mumble` disabled, nobody hears anyone until the server adds them to a channel. Proximity chat needs a spatial channel (mode `1`) that every player joins, for example when their character loads.
+- **A player can be in several channels at once.** For example, a spatial proximity channel and a non-spatial radio channel. They hear and are heard in both.
+- **Per-player range:** `SetPlayerVoiceProximityRange(playerSrc, range)` (server) sets how far a player is heard inside a spatial channel. Use it for whisper, normal and shout levels.
+- **Talking detection:** use the game native `NETWORK_IS_PLAYER_TALKING` on the client. It works with the new voice; `MUMBLE_IS_PLAYER_TALKING` is a Mumble native.
+- **Mumble natives without `sv_mumble`:** every call prints `Enable setr sv_mumble true to use the mumble natives`. This includes `MUMBLE_SET_SUBMIX_FOR_SERVER_ID`, so the [Submixes](#submixes) section does not apply to the new voice yet.
+
 #### Migrating from Mumble natives
 
 | Deprecated (client-side)           | Replacement (server-side)                                  |
