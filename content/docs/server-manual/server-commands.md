@@ -66,6 +66,25 @@ Example:
 refresh
 ```
 
+### `resource_advisories [status|list|refresh]`
+
+{{% alert theme="warning" %}}
+**FiveM for GTAV Enhanced** currently does not have the `resource_advisories` command. Advisory warnings appear in the server console when affected resources start.
+{{% /alert %}}
+
+Checks your resources against a list of known security vulnerabilities in resources. The server console prints a warning if an affected resource is started. Resources affected by a high or critical severity advisory are blocked from starting 30 or 7 days after the advisory is published, respectively.
+
+- `status`: default command. Shows which running resources are or may be affected, and which resources are blocked from starting.
+- `list`: lists all known advisories.
+- `refresh`: refreshes the list of known advisories.
+
+Example:
+
+```
+resource_advisories
+resource_advisories list
+```
+
 ## Global commands
 
 ### `exec [filename]`
