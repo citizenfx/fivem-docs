@@ -6,7 +6,7 @@ description: >
   Create your first script in FiveM.
 ---
 
-{{% video src="https://runtime.fivem.net/edu/step-4_helloworld.mp4" %}}
+{{% video src="https://docs-static.cfx-services.net/edu/step-4_helloworld.mp4" %}}
 
 ## Creating a script with Visual Studio Code
 
@@ -79,7 +79,7 @@ Let's explore some of the simple to use natives first and incorporate them into 
 ### Disabling the minimap
 
 While the minimap is helpful it is not wanted in some cases so let's disable it:
-{{% video src="https://runtime.fivem.net/edu/step-5_displayradar.mp4" %}}
+{{% video src="https://docs-static.cfx-services.net/edu/step-5_displayradar.mp4" %}}
 
 1. Open the [native reference](/natives/) and try finding the [**DisplayRadar**](/natives/?_0xA0EBB943C300E693) native.
 2. Go to the helloWorld folder and double-click on client.lua and remove everything inside.

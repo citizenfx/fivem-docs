@@ -10,7 +10,7 @@ description: >
 If you already have FiveM downloaded and installed, you can skip this step.
 {{% /alert %}}
 
-{{% video src="https://runtime.fivem.net/edu/step-1_install-setup-fivem.mp4" %}}
+{{% video src="https://docs-static.cfx-services.net/edu/step-1_install-setup-fivem.mp4" %}}
 
 ## 1. Download the FiveM client
 
